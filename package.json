@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "scripts": { "dev": "vite", "build": "tsc --noEmit && vite build", "preview": "vite preview" },
+  "scripts": { "dev": "vite", "build": "node ./node_modules/typescript/bin/tsc --noEmit && vite build", "preview": "vite preview" },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.1.0",
     "i18next": "^23.16.8",
