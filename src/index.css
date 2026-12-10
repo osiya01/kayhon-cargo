@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  html { scroll-behavior: smooth; }
+  @media (min-width: 1920px) { html { font-size: 112.5%; } }
+  @media (min-width: 2400px) { html { font-size: 125%; } }
+  body { @apply bg-white text-ink font-sans antialiased overflow-x-hidden; }
+  h1, h2, h3, p, li, dd, dt { overflow-wrap: break-word; }
+  h1, h2, h3 { @apply font-extrabold uppercase tracking-tight leading-[1.04] text-green; }
+  :focus-visible { outline: 3px solid #F58216; outline-offset: 3px; }
+}
