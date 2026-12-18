@@ -58,9 +58,18 @@ function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-green/10 bg-white/90 backdrop-blur">
       <Container className="flex h-16 items-center justify-between gap-2 px-4 sm:h-[5.25rem] sm:gap-3 sm:px-8">
-        <Link to="/" aria-label="KAYHON CARGO">
-          <Logo />
-        </Link>
+        <Link
+  to="/"
+  aria-label="KAYHON CARGO"
+  className="flex min-w-0 items-center gap-2 sm:gap-3"
+>
+  <Logo />
+
+  <span className="flex shrink-0 flex-col whitespace-nowrap text-base font-extrabold leading-[1.05] tracking-tight text-green min-[400px]:flex-row min-[400px]:gap-1.5 min-[400px]:text-lg sm:text-xl">
+    <span>KAYHON</span>
+    <span className="text-brand">CARGO</span>
+  </span>
+</Link>
         <nav className="hidden items-center gap-1 xl:flex">
           {links.map((l) => (
             <NavLink key={l.to} to={l.to} end={l.to === "/"} className={cls}>
